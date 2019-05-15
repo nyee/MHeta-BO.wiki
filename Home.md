@@ -7,5 +7,5 @@ Inputs:
 3. Playstyle - Distribution attacks
 
 Output:
-Optimized Build: List of equipment slot and decorations to slot in.
-Objective Value - Similar to DPS
+1. Optimized Build: List of equipment slot and decorations to slot in.
+2. Objective Value - Similar to DPS
